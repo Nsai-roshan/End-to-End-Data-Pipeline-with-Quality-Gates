@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+logs/
+tmp/
+.env
+airflow/logs/
+airflow/plugins/__pycache__/
+warehouse.db
+target/
+dbt_packages/
+.DS_Store

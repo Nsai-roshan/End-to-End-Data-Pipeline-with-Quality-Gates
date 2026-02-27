@@ -1,0 +1,6 @@
+customer_id,customer_name,customer_email,customer_segment,created_at
+1,Alice Johnson,alice@example.com,enterprise,2024-01-10 09:00:00
+2,Bob Smith,bob@example.com,small_business,2024-01-11 10:30:00
+3,Carla Gomez,carla@example.com,consumer,2024-01-13 11:45:00
+4,David Lee,david@example.com,enterprise,2024-01-15 14:20:00
+5,Emma Brown,emma@example.com,consumer,2024-01-18 08:10:00
